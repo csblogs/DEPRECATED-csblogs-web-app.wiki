@@ -1,4 +1,4 @@
-CSBlogs is a node.js web application serving the Computer Science blogging community. Hosted at csblogs.com
+####_CSBlogs is a node.js web application serving the Computer Science blogging community. Hosted at csblogs.com_
 
 ## Get Involved
 CS Blogs is a project in its infancy, and so now is a great time to get involved! There are a few ways in which to do this, and these are outlined in some detail below.
